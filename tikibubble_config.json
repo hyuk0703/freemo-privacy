@@ -2,7 +2,7 @@
   "review_prompt_enabled": true,
   "review_reward_enabled": false,
   "review_reward_coins": 500,
-  "review_first_clear_stage": 2,
+  "review_first_clear_stage": 16,
   "review_retry_clears": 5,
   "review_min_days_between_prompts": 1,
   "updated_at": "2026-12-26"
